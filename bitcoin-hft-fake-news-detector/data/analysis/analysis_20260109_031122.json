@@ -1,0 +1,587 @@
+{
+  "timestamp": "2026-01-09T03:11:22.201862",
+  "summary": {
+    "total_news": 10,
+    "fake_news_count": 0,
+    "suspicious_count": 1,
+    "high_credibility_count": 10,
+    "average_credibility": 0.758,
+    "average_sentiment": -0.025916666666666664
+  },
+  "analysis_results": [
+    {
+      "id": 28600013,
+      "title": "Morgan Stanley Files for Bitcoin and Solana ETFs, Shiba Inu (SHIB) Price Erases Zero, Bollinger Shares XRP Warning \u2014 Crypto News Digest",
+      "source": "Unknown",
+      "sentiment": {
+        "polarity": -0.03,
+        "subjectivity": 0.0,
+        "vader_compound": -0.1027,
+        "vader_pos": 0.093,
+        "vader_neg": 0.102,
+        "vader_neu": 0.805,
+        "context_adjustment": -0.03,
+        "sentiment_label": "NEUTRAL",
+        "combined_text": "morgan stanley files for bitcoin and solana etfs shiba inu shib price erases zero bollinger shares xrp warning crypto news digest morgan stanley files for bitcoin and solana etfs shiba inu shib price "
+      },
+      "credibility": 0.76,
+      "credibility_assessment": {
+        "level": "MEDIUM_HIGH",
+        "emoji": "\ud83d\udc4d",
+        "description": "Fairly credible",
+        "action": "Consider for trading"
+      },
+      "fake_news_detection": {
+        "is_fake": false,
+        "fake_probability": 0.184,
+        "factors": {
+          "credibility": 0.24,
+          "sentiment_extremity": 0.2,
+          "subjectivity": 0.0,
+          "urgency_keywords": 0.3,
+          "source_reputation": 0.2
+        },
+        "red_flags": [],
+        "verdict": "\u2705 LOW RISK: Appears legitimate",
+        "threshold_used": 0.7
+      },
+      "trading_signal": {
+        "action": "HOLD",
+        "confidence": 0.5,
+        "reason": "Neutral sentiment or low credibility",
+        "risk_level": "LOW",
+        "sentiment_polarity": -0.03,
+        "credibility_score": 0.76,
+        "news_title": "Morgan Stanley Files for Bitcoin and Solana ETFs, "
+      },
+      "published_at": "2026-01-07T21:28:50Z",
+      "analysis_timestamp": "2026-01-09T03:11:22.189555"
+    },
+    {
+      "id": 28600555,
+      "title": "\u201cEvery Metric\u201d Points to a Bitcoin Bear Market, CryptoQuant Analyst Says",
+      "source": "Unknown",
+      "sentiment": {
+        "polarity": -0.03,
+        "subjectivity": 0.0,
+        "vader_compound": 0.0,
+        "vader_pos": 0.0,
+        "vader_neg": 0.0,
+        "vader_neu": 1.0,
+        "context_adjustment": -0.03,
+        "sentiment_label": "NEUTRAL",
+        "combined_text": "every metric points to a bitcoin bear market cryptoquant analyst says every metric points to a bitcoin bear market cryptoquant analyst says"
+      },
+      "credibility": 0.74,
+      "credibility_assessment": {
+        "level": "MEDIUM_HIGH",
+        "emoji": "\ud83d\udc4d",
+        "description": "Fairly credible",
+        "action": "Consider for trading"
+      },
+      "fake_news_detection": {
+        "is_fake": false,
+        "fake_probability": 0.17100000000000004,
+        "factors": {
+          "credibility": 0.26,
+          "sentiment_extremity": 0.2,
+          "subjectivity": 0.0,
+          "urgency_keywords": 0.1,
+          "source_reputation": 0.2
+        },
+        "red_flags": [],
+        "verdict": "\u2705 LOW RISK: Appears legitimate",
+        "threshold_used": 0.7
+      },
+      "trading_signal": {
+        "action": "HOLD",
+        "confidence": 0.5,
+        "reason": "Neutral sentiment or low credibility",
+        "risk_level": "LOW",
+        "sentiment_polarity": -0.03,
+        "credibility_score": 0.74,
+        "news_title": "\u201cEvery Metric\u201d Points to a Bitcoin Bear Market, Cr"
+      },
+      "published_at": "2026-01-07T21:27:35Z",
+      "analysis_timestamp": "2026-01-09T03:11:22.191554"
+    },
+    {
+      "id": 28598753,
+      "title": "Bitcoin Slips Below $92,000 as Liquidations Flush the Market \u2014 Here Is Why This Move May Reset Momentum",
+      "source": "Unknown",
+      "sentiment": {
+        "polarity": -0.03,
+        "subjectivity": 0.0,
+        "vader_compound": 0.0,
+        "vader_pos": 0.0,
+        "vader_neg": 0.0,
+        "vader_neu": 1.0,
+        "context_adjustment": -0.03,
+        "sentiment_label": "NEUTRAL",
+        "combined_text": "bitcoin slips below $92000 as liquidations flush the market here is why this move may reset momentum bitcoin slips below $92000 as liquidations flush the market here is why this move may reset momentu"
+      },
+      "credibility": 0.76,
+      "credibility_assessment": {
+        "level": "MEDIUM_HIGH",
+        "emoji": "\ud83d\udc4d",
+        "description": "Fairly credible",
+        "action": "Consider for trading"
+      },
+      "fake_news_detection": {
+        "is_fake": false,
+        "fake_probability": 0.16400000000000003,
+        "factors": {
+          "credibility": 0.24,
+          "sentiment_extremity": 0.2,
+          "subjectivity": 0.0,
+          "urgency_keywords": 0.1,
+          "source_reputation": 0.2
+        },
+        "red_flags": [],
+        "verdict": "\u2705 LOW RISK: Appears legitimate",
+        "threshold_used": 0.7
+      },
+      "trading_signal": {
+        "action": "HOLD",
+        "confidence": 0.5,
+        "reason": "Neutral sentiment or low credibility",
+        "risk_level": "LOW",
+        "sentiment_polarity": -0.03,
+        "credibility_score": 0.76,
+        "news_title": "Bitcoin Slips Below $92,000 as Liquidations Flush "
+      },
+      "published_at": "2026-01-07T21:03:39Z",
+      "analysis_timestamp": "2026-01-09T03:11:22.192554"
+    },
+    {
+      "id": 28598739,
+      "title": "\u2018Industrial-grade settlement\u2019 \u2013 Does XRP now have an edge other altcoins don\u2019t?",
+      "source": "Unknown",
+      "sentiment": {
+        "polarity": -0.125,
+        "subjectivity": 0.375,
+        "vader_compound": 0.0,
+        "vader_pos": 0.0,
+        "vader_neg": 0.0,
+        "vader_neu": 1.0,
+        "context_adjustment": 0.0,
+        "sentiment_label": "SLIGHTLY NEGATIVE",
+        "combined_text": "industrial-grade settlement does xrp now have an edge other altcoins dont? industrial-grade settlement does xrp now have an edge other altcoins dont?"
+      },
+      "credibility": 0.77,
+      "credibility_assessment": {
+        "level": "MEDIUM_HIGH",
+        "emoji": "\ud83d\udc4d",
+        "description": "Fairly credible",
+        "action": "Consider for trading"
+      },
+      "fake_news_detection": {
+        "is_fake": false,
+        "fake_probability": 0.2705,
+        "factors": {
+          "credibility": 0.23,
+          "sentiment_extremity": 0.2,
+          "subjectivity": 0.45,
+          "urgency_keywords": 0.3,
+          "source_reputation": 0.2
+        },
+        "red_flags": [],
+        "verdict": "\u2705 LOW RISK: Appears legitimate",
+        "threshold_used": 0.7
+      },
+      "trading_signal": {
+        "action": "HOLD",
+        "confidence": 0.5,
+        "reason": "Neutral sentiment or low credibility",
+        "risk_level": "LOW",
+        "sentiment_polarity": -0.125,
+        "credibility_score": 0.77,
+        "news_title": "\u2018Industrial-grade settlement\u2019 \u2013 Does XRP now have "
+      },
+      "published_at": "2026-01-07T21:00:42Z",
+      "analysis_timestamp": "2026-01-09T03:11:22.193555"
+    },
+    {
+      "id": 28598918,
+      "title": "Bulls in Despair as Bitcoin Erases 2026 Gains",
+      "source": "Unknown",
+      "sentiment": {
+        "polarity": 0.03,
+        "subjectivity": 0.0,
+        "vader_compound": 0.0516,
+        "vader_pos": 0.224,
+        "vader_neg": 0.215,
+        "vader_neu": 0.561,
+        "context_adjustment": 0.03,
+        "sentiment_label": "NEUTRAL",
+        "combined_text": "bulls in despair as bitcoin erases 2026 gains bulls in despair as bitcoin erases 2026 gains"
+      },
+      "credibility": 0.74,
+      "credibility_assessment": {
+        "level": "MEDIUM_HIGH",
+        "emoji": "\ud83d\udc4d",
+        "description": "Fairly credible",
+        "action": "Consider for trading"
+      },
+      "fake_news_detection": {
+        "is_fake": false,
+        "fake_probability": 0.17100000000000004,
+        "factors": {
+          "credibility": 0.26,
+          "sentiment_extremity": 0.2,
+          "subjectivity": 0.0,
+          "urgency_keywords": 0.1,
+          "source_reputation": 0.2
+        },
+        "red_flags": [],
+        "verdict": "\u2705 LOW RISK: Appears legitimate",
+        "threshold_used": 0.7
+      },
+      "trading_signal": {
+        "action": "HOLD",
+        "confidence": 0.5,
+        "reason": "Neutral sentiment or low credibility",
+        "risk_level": "LOW",
+        "sentiment_polarity": 0.03,
+        "credibility_score": 0.74,
+        "news_title": "Bulls in Despair as Bitcoin Erases 2026 Gains"
+      },
+      "published_at": "2026-01-07T20:53:46Z",
+      "analysis_timestamp": "2026-01-09T03:11:22.193555"
+    },
+    {
+      "id": 28598598,
+      "title": "Babylon receives $15M from a16z Crypto to expand Bitcoin-native lending",
+      "source": "Unknown",
+      "sentiment": {
+        "polarity": 0.0,
+        "subjectivity": 0.0,
+        "vader_compound": 0.5574,
+        "vader_pos": 0.204,
+        "vader_neg": 0.0,
+        "vader_neu": 0.796,
+        "context_adjustment": 0.0,
+        "sentiment_label": "NEUTRAL",
+        "combined_text": "babylon receives $15m from a16z crypto to expand bitcoin-native lending babylon receives $15m from a16z crypto to expand bitcoin-native lending"
+      },
+      "credibility": 0.74,
+      "credibility_assessment": {
+        "level": "MEDIUM_HIGH",
+        "emoji": "\ud83d\udc4d",
+        "description": "Fairly credible",
+        "action": "Consider for trading"
+      },
+      "fake_news_detection": {
+        "is_fake": false,
+        "fake_probability": 0.246,
+        "factors": {
+          "credibility": 0.26,
+          "sentiment_extremity": 0.5,
+          "subjectivity": 0.0,
+          "urgency_keywords": 0.1,
+          "source_reputation": 0.2
+        },
+        "red_flags": [],
+        "verdict": "\u2705 LOW RISK: Appears legitimate",
+        "threshold_used": 0.7
+      },
+      "trading_signal": {
+        "action": "HOLD",
+        "confidence": 0.5,
+        "reason": "Neutral sentiment or low credibility",
+        "risk_level": "LOW",
+        "sentiment_polarity": 0.0,
+        "credibility_score": 0.74,
+        "news_title": "Babylon receives $15M from a16z Crypto to expand B"
+      },
+      "published_at": "2026-01-07T20:48:35Z",
+      "analysis_timestamp": "2026-01-09T03:11:22.194862"
+    },
+    {
+      "id": 28601180,
+      "title": "Bitcoin slid toward $91K as traders focused on a CME weekend gap near $90,600.\n\nHistorically, BTC often retraces to fill these gaps before choosing its next direction.\n@jennsanasie brings you \"Chart of the Day,\" presented by @cryptocom.",
+      "source": "Unknown",
+      "sentiment": {
+        "polarity": 0.03333333333333333,
+        "subjectivity": 0.13333333333333333,
+        "vader_compound": 0.6369,
+        "vader_pos": 0.073,
+        "vader_neg": 0.0,
+        "vader_neu": 0.927,
+        "context_adjustment": 0.0,
+        "sentiment_label": "NEUTRAL",
+        "combined_text": "bitcoin slid toward $91k as traders focused on a cme weekend gap near $90600. historically btc often retraces to fill these gaps before choosing its next direction. brings you chart of the day present"
+      },
+      "credibility": 0.8200000000000001,
+      "credibility_assessment": {
+        "level": "HIGH",
+        "emoji": "\u2705",
+        "description": "Very credible source",
+        "action": "Trust for trading decisions"
+      },
+      "fake_news_detection": {
+        "is_fake": false,
+        "fake_probability": 0.3,
+        "factors": {
+          "credibility": 0.18,
+          "sentiment_extremity": 0.7,
+          "subjectivity": 0.16,
+          "urgency_keywords": 0.1,
+          "source_reputation": 0.2
+        },
+        "red_flags": [],
+        "verdict": "\u26a0\ufe0f  MODERATE RISK: Some concerns but probably real",
+        "threshold_used": 0.7
+      },
+      "trading_signal": {
+        "action": "HOLD",
+        "confidence": 0.5,
+        "reason": "Neutral sentiment or low credibility",
+        "risk_level": "LOW",
+        "sentiment_polarity": 0.03333333333333333,
+        "credibility_score": 0.8200000000000001,
+        "news_title": "Bitcoin slid toward $91K as traders focused on a C"
+      },
+      "published_at": "2026-01-07T20:48:23Z",
+      "analysis_timestamp": "2026-01-09T03:11:22.195864"
+    },
+    {
+      "id": 28600047,
+      "title": "Investors Back Maxi Doge as the Next Crypto to Explode by Q2 of 2026",
+      "source": "Unknown",
+      "sentiment": {
+        "polarity": 0.0,
+        "subjectivity": 0.0,
+        "vader_compound": 0.0,
+        "vader_pos": 0.0,
+        "vader_neg": 0.0,
+        "vader_neu": 1.0,
+        "context_adjustment": 0.0,
+        "sentiment_label": "NEUTRAL",
+        "combined_text": "investors back maxi doge as the next crypto to explode by q2 of 2026 investors back maxi doge as the next crypto to explode by q2 of 2026"
+      },
+      "credibility": 0.74,
+      "credibility_assessment": {
+        "level": "MEDIUM_HIGH",
+        "emoji": "\ud83d\udc4d",
+        "description": "Fairly credible",
+        "action": "Consider for trading"
+      },
+      "fake_news_detection": {
+        "is_fake": false,
+        "fake_probability": 0.17100000000000004,
+        "factors": {
+          "credibility": 0.26,
+          "sentiment_extremity": 0.2,
+          "subjectivity": 0.0,
+          "urgency_keywords": 0.1,
+          "source_reputation": 0.2
+        },
+        "red_flags": [],
+        "verdict": "\u2705 LOW RISK: Appears legitimate",
+        "threshold_used": 0.7
+      },
+      "trading_signal": {
+        "action": "HOLD",
+        "confidence": 0.5,
+        "reason": "Neutral sentiment or low credibility",
+        "risk_level": "LOW",
+        "sentiment_polarity": 0.0,
+        "credibility_score": 0.74,
+        "news_title": "Investors Back Maxi Doge as the Next Crypto to Exp"
+      },
+      "published_at": "2026-01-07T20:47:57Z",
+      "analysis_timestamp": "2026-01-09T03:11:22.196867"
+    },
+    {
+      "id": 28598552,
+      "title": "Morgan Stanley just filed for two crypto ETFs, but one massive omission sends a brutal signal",
+      "source": "Unknown",
+      "sentiment": {
+        "polarity": -0.4375,
+        "subjectivity": 1.0,
+        "vader_compound": -0.9231,
+        "vader_pos": 0.0,
+        "vader_neg": 0.288,
+        "vader_neu": 0.712,
+        "context_adjustment": 0.0,
+        "sentiment_label": "STRONGLY NEGATIVE",
+        "combined_text": "morgan stanley just filed for two crypto etfs but one massive omission sends a brutal signal morgan stanley just filed for two crypto etfs but one massive omission sends a brutal signal"
+      },
+      "credibility": 0.74,
+      "credibility_assessment": {
+        "level": "MEDIUM_HIGH",
+        "emoji": "\ud83d\udc4d",
+        "description": "Fairly credible",
+        "action": "Consider for trading"
+      },
+      "fake_news_detection": {
+        "is_fake": false,
+        "fake_probability": 0.546,
+        "factors": {
+          "credibility": 0.26,
+          "sentiment_extremity": 0.9,
+          "subjectivity": 1.0,
+          "urgency_keywords": 0.1,
+          "source_reputation": 0.2
+        },
+        "red_flags": [
+          "Highly subjective content (> 0.9)"
+        ],
+        "verdict": "\ud83d\udd0d UNCLEAR: Needs further verification",
+        "threshold_used": 0.7
+      },
+      "trading_signal": {
+        "action": "SELL",
+        "confidence": 0.5549999999999999,
+        "reason": "Strong negative sentiment from credible source",
+        "risk_level": "LOW",
+        "sentiment_polarity": -0.4375,
+        "credibility_score": 0.74,
+        "news_title": "Morgan Stanley just filed for two crypto ETFs, but"
+      },
+      "published_at": "2026-01-07T20:45:37Z",
+      "analysis_timestamp": "2026-01-09T03:11:22.197867"
+    },
+    {
+      "id": 28598585,
+      "title": "60K Bitcoin absorbed by accumulators as miners send BTC to exchanges: Will the rally stall?",
+      "source": "Unknown",
+      "sentiment": {
+        "polarity": 0.32999999999999996,
+        "subjectivity": 0.9,
+        "vader_compound": -0.4515,
+        "vader_pos": 0.0,
+        "vader_neg": 0.124,
+        "vader_neu": 0.876,
+        "context_adjustment": 0.03,
+        "sentiment_label": "STRONGLY POSITIVE",
+        "combined_text": "60k bitcoin absorbed by accumulators as miners send btc to exchanges will the rally stall? 60k bitcoin absorbed by accumulators as miners send btc to exchanges will the rally stall?"
+      },
+      "credibility": 0.77,
+      "credibility_assessment": {
+        "level": "MEDIUM_HIGH",
+        "emoji": "\ud83d\udc4d",
+        "description": "Fairly credible",
+        "action": "Consider for trading"
+      },
+      "fake_news_detection": {
+        "is_fake": false,
+        "fake_probability": 0.4355,
+        "factors": {
+          "credibility": 0.23,
+          "sentiment_extremity": 0.5,
+          "subjectivity": 1.0,
+          "urgency_keywords": 0.1,
+          "source_reputation": 0.2
+        },
+        "red_flags": [],
+        "verdict": "\u26a0\ufe0f  MODERATE RISK: Some concerns but probably real",
+        "threshold_used": 0.7
+      },
+      "trading_signal": {
+        "action": "BUY",
+        "confidence": 0.5775,
+        "reason": "Strong positive sentiment from credible source",
+        "risk_level": "LOW",
+        "sentiment_polarity": 0.32999999999999996,
+        "credibility_score": 0.77,
+        "news_title": "60K Bitcoin absorbed by accumulators as miners sen"
+      },
+      "published_at": "2026-01-07T20:45:00Z",
+      "analysis_timestamp": "2026-01-09T03:11:22.198864"
+    }
+  ],
+  "trading_signals": [
+    {
+      "action": "HOLD",
+      "confidence": 0.5,
+      "reason": "Neutral sentiment or low credibility",
+      "risk_level": "LOW",
+      "sentiment_polarity": -0.03,
+      "credibility_score": 0.76,
+      "news_title": "Morgan Stanley Files for Bitcoin and Solana ETFs, "
+    },
+    {
+      "action": "HOLD",
+      "confidence": 0.5,
+      "reason": "Neutral sentiment or low credibility",
+      "risk_level": "LOW",
+      "sentiment_polarity": -0.03,
+      "credibility_score": 0.74,
+      "news_title": "\u201cEvery Metric\u201d Points to a Bitcoin Bear Market, Cr"
+    },
+    {
+      "action": "HOLD",
+      "confidence": 0.5,
+      "reason": "Neutral sentiment or low credibility",
+      "risk_level": "LOW",
+      "sentiment_polarity": -0.03,
+      "credibility_score": 0.76,
+      "news_title": "Bitcoin Slips Below $92,000 as Liquidations Flush "
+    },
+    {
+      "action": "HOLD",
+      "confidence": 0.5,
+      "reason": "Neutral sentiment or low credibility",
+      "risk_level": "LOW",
+      "sentiment_polarity": -0.125,
+      "credibility_score": 0.77,
+      "news_title": "\u2018Industrial-grade settlement\u2019 \u2013 Does XRP now have "
+    },
+    {
+      "action": "HOLD",
+      "confidence": 0.5,
+      "reason": "Neutral sentiment or low credibility",
+      "risk_level": "LOW",
+      "sentiment_polarity": 0.03,
+      "credibility_score": 0.74,
+      "news_title": "Bulls in Despair as Bitcoin Erases 2026 Gains"
+    },
+    {
+      "action": "HOLD",
+      "confidence": 0.5,
+      "reason": "Neutral sentiment or low credibility",
+      "risk_level": "LOW",
+      "sentiment_polarity": 0.0,
+      "credibility_score": 0.74,
+      "news_title": "Babylon receives $15M from a16z Crypto to expand B"
+    },
+    {
+      "action": "HOLD",
+      "confidence": 0.5,
+      "reason": "Neutral sentiment or low credibility",
+      "risk_level": "LOW",
+      "sentiment_polarity": 0.03333333333333333,
+      "credibility_score": 0.8200000000000001,
+      "news_title": "Bitcoin slid toward $91K as traders focused on a C"
+    },
+    {
+      "action": "HOLD",
+      "confidence": 0.5,
+      "reason": "Neutral sentiment or low credibility",
+      "risk_level": "LOW",
+      "sentiment_polarity": 0.0,
+      "credibility_score": 0.74,
+      "news_title": "Investors Back Maxi Doge as the Next Crypto to Exp"
+    },
+    {
+      "action": "SELL",
+      "confidence": 0.5549999999999999,
+      "reason": "Strong negative sentiment from credible source",
+      "risk_level": "LOW",
+      "sentiment_polarity": -0.4375,
+      "credibility_score": 0.74,
+      "news_title": "Morgan Stanley just filed for two crypto ETFs, but"
+    },
+    {
+      "action": "BUY",
+      "confidence": 0.5775,
+      "reason": "Strong positive sentiment from credible source",
+      "risk_level": "LOW",
+      "sentiment_polarity": 0.32999999999999996,
+      "credibility_score": 0.77,
+      "news_title": "60K Bitcoin absorbed by accumulators as miners sen"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+api:
+  cryptopanic:
+    api_key: "c2clc17f8474899b2d07da605a737f179d2e70b1"
+    base_url: "https://cryptopanic.com/api/developer/v2"
+
+model:
+  fake_news_threshold: 0.7
+  sentiment_threshold: 0.3
+  min_confidence: 0.6
+
+trading:
+  min_volume: 1000000
+  signal_duration: 5
+  max_position_size: 0.1
+
+data_collection:
+  interval_seconds: 60
+  max_historical_days: 30
+  save_raw_data: true
+
+logging:
+  level: "INFO"
+  file: "logs/fake_news_detector.log"
